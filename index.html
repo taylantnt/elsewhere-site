@@ -1,0 +1,214 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#120e18">
+  <meta name="description" content="Elsewhere is an indie visual novel about arriving in Tokyo and deciding how to make a life there. Now in development.">
+  <meta property="og:title" content="Elsewhere — A Tokyo Visual Novel">
+  <meta property="og:description" content="Ninety days in Tokyo. Make yourself at home.">
+  <meta property="og:image" content="assets/hero.webp">
+  <meta property="og:type" content="website">
+  <title>Elsewhere | A Tokyo Visual Novel</title>
+  <link rel="icon" href="assets/petal.png" type="image/png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600&family=DM+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="preload" as="image" href="assets/hero.webp">
+  <link rel="stylesheet" href="style.css">
+  <script src="site.js" defer></script>
+</head>
+<body id="top">
+  <a class="skip" href="#story">Skip to the story</a>
+
+  <header class="site-header" id="siteHeader">
+    <div class="header-inner wrap">
+      <a class="wordmark" href="#top" aria-label="Elsewhere, back to top"><img src="assets/petal.png" alt=""> Elsewhere</a>
+      <nav class="nav" id="nav" aria-label="Main navigation">
+        <a href="#story">Story</a>
+        <a href="#tokyo">Tokyo</a>
+        <a href="#people">People</a>
+        <a href="#gallery">Gallery</a>
+      </nav>
+      <div class="header-end">
+        <span class="status"><i></i> In development</span>
+        <button class="menu-toggle" id="menuToggle" type="button" aria-expanded="false" aria-controls="nav" aria-label="Open menu"><span></span><span></span><span></span></button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero" id="hero" aria-label="Elsewhere introduction">
+      <div class="hero__bg" aria-hidden="true"></div>
+      <div class="hero__glow" aria-hidden="true"></div>
+      <div class="petals" id="petals" aria-hidden="true"></div>
+
+      <div class="hero-copy">
+        <p class="eyebrow hero__eyebrow"><span></span> An indie visual novel set in Tokyo <span></span></p>
+        <h1><img src="assets/logo.webp" alt="Elsewhere" width="900"></h1>
+        <p class="tagline">Ninety days in Tokyo.<br>Make yourself at home.</p>
+        <a class="button primary" href="#story"><span>Step into Tokyo</span><span aria-hidden="true">↓</span></a>
+      </div>
+
+      <div class="hero-meta">
+        <span class="hero-location" lang="ja">東京 <b></b> <span lang="en">Tokyo, Japan</span></span>
+        <button id="sound" class="sound" type="button" aria-pressed="false" hidden><span aria-hidden="true">♫</span> <span id="sound-label">Play title theme</span></button>
+        <audio id="theme" src="assets/title-theme.mp3" preload="none"></audio>
+      </div>
+      <a class="scroll-cue" href="#story" aria-label="Scroll to the story"><span>Scroll</span><i aria-hidden="true"></i></a>
+    </section>
+
+    <div class="marquee" aria-hidden="true">
+      <div class="marquee__track">
+        <span>Narita</span><span>Shibuya</span><span>Asakusa</span><span>Kamakura</span><span>Akihabara</span><span>Sentō</span><span>Nakano</span><span>Matsuri</span>
+        <span>Narita</span><span>Shibuya</span><span>Asakusa</span><span>Kamakura</span><span>Akihabara</span><span>Sentō</span><span>Nakano</span><span>Matsuri</span>
+      </div>
+    </div>
+
+    <div class="reading-progress" aria-hidden="true"></div>
+
+    <section class="story" id="story">
+      <div class="wrap story-inner">
+        <div class="story-copy reveal">
+          <p class="eyebrow pink"><img src="assets/petal.png" alt=""> The story</p>
+          <h2>It starts with a train ride.</h2>
+          <p class="lede">You’ve just landed in Japan. A host family is waiting, school is about to start, and you still have to think twice before saying hello.</p>
+          <p>In <em>Elsewhere</em>, you’ll spend your afternoons getting to know Tokyo. Pick a place to go, see who’s free, and decide which invitations to say yes to. Some days end exactly where you expect. Others leave you wondering which parts you remember for a reason.</p>
+          <a class="text-link" href="#gallery">See the game <span aria-hidden="true">→</span></a>
+        </div>
+        <figure class="arrival reveal">
+          <div class="frame">
+            <img src="assets/arrival.webp" alt="View from inside the train from Narita" width="1440" height="810" loading="lazy">
+            <span class="corner corner--tl"></span><span class="corner corner--tr"></span>
+            <span class="corner corner--bl"></span><span class="corner corner--br"></span>
+          </div>
+          <figcaption><span>From the game</span><span>Narita → Tokyo</span></figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <section class="stats-band" aria-label="Game at a glance">
+      <div class="wrap stats">
+        <div class="stat reveal"><b data-count="90">90</b><span>Days in Tokyo</span></div>
+        <div class="stat reveal"><b data-count="5">5</b><span>Confidants</span></div>
+        <div class="stat reveal"><b data-count="3">3</b><span>Ways it ends</span></div>
+        <div class="stat reveal"><b data-count="1">1</b><span>Place to call home</span></div>
+      </div>
+    </section>
+
+    <section class="afternoon">
+      <div class="wrap afternoon-inner">
+        <figure class="scene reveal">
+          <img class="scene-bg" src="assets/shibuya.webp" alt="Shibuya seen from a rooftop at sunset" loading="lazy">
+          <img class="portrait" src="assets/hikari-family.webp" alt="Hikari in her everyday school outfit" loading="lazy">
+          <figcaption>Illustrated scene <span>·</span> Shibuya</figcaption>
+        </figure>
+        <div class="afternoon-copy reveal">
+          <p class="eyebrow pink"><img src="assets/petal.png" alt=""> Life in Tokyo</p>
+          <h2>How will you spend your afternoon?</h2>
+          <dl class="features">
+            <div><dt><span>01</span> See the city with Hikari</dt><dd>Your host sister knows her way around. Go with her and get to know the streets, and each other.</dd></div>
+            <div><dt><span>02</span> Keep in touch on WIRE</dt><dd>Read messages, check your calendar, or pull up the map on your in-game phone.</dd></div>
+            <div><dt><span>03</span> Take your camera out</dt><dd>Meet the photography club and try your hand at taking the shot they’re looking for.</dd></div>
+          </dl>
+        </div>
+      </div>
+    </section>
+
+    <section class="explore wrap" id="tokyo">
+      <div class="section-head reveal">
+        <div>
+          <p class="eyebrow pink" lang="ja">東京とその先</p>
+          <h2>Tokyo, and a little further.</h2>
+        </div>
+        <p class="section-lede">Some afternoons are for earning a little extra yen or printing photos from your last outing. Others take you out of the neighborhood entirely.</p>
+      </div>
+      <div class="destination-grid">
+        <article class="place place--hero reveal"><img src="assets/festival.webp" alt="Lanterns above a mikoshi procession" loading="lazy"><div class="place__copy"><p class="place__tag">01 · Neighborhood</p><h3>A neighborhood matsuri</h3><p>Follow the sound of the procession as neighbors carry a portable shrine through the street.</p></div></article>
+        <article class="place reveal"><img src="assets/kamakura.webp" alt="The Great Buddha of Kamakura" loading="lazy"><div class="place__copy"><p class="place__tag">02 · Day trip</p><h3>Kamakura</h3></div></article>
+        <article class="place reveal"><img src="assets/bathhouse.webp" alt="Exterior of a Japanese public bathhouse" loading="lazy"><div class="place__copy"><p class="place__tag">03 · After school</p><h3>Your first sentō</h3></div></article>
+        <article class="place reveal"><img src="assets/kissaten.webp" alt="A quiet kissaten café interior" loading="lazy"><div class="place__copy"><p class="place__tag">04 · Slow afternoon</p><h3>A table by the window</h3></div></article>
+        <article class="place reveal"><img src="assets/honki.webp" alt="The neon front of the Honki shop" loading="lazy"><div class="place__copy"><p class="place__tag">05 · Evening</p><h3>Under the neon</h3></div></article>
+      </div>
+    </section>
+
+    <section class="cast-band" id="people">
+      <div class="wrap">
+        <div class="section-head reveal">
+          <div>
+            <p class="eyebrow pink">The Nagai family</p>
+            <h2>A new home, with people of its own.</h2>
+          </div>
+          <p class="section-lede">Your host family opens the door to a life in Tokyo. Breakfast, house rules, familiar routines, and the small ways people learn to live together.</p>
+        </div>
+        <div class="cast-grid family-grid">
+          <article class="cast-card reveal"><div class="cast-portrait"><img src="assets/hikari-family.webp" alt="Hikari in her everyday school outfit" loading="lazy"></div><div class="cast-copy"><p class="eyebrow pink">Your host sister</p><h3>Hikari Nagai</h3><p>Quick-witted and capable, Hikari becomes your first guide to the city. She knows the train routes, the shortcuts, and when to invite you along for a run.</p></div></article>
+          <article class="cast-card reveal"><div class="cast-portrait"><img src="assets/mother.webp" alt="Miharu Nagai, the host family’s mother" loading="lazy"></div><div class="cast-copy"><p class="eyebrow pink">Your host mother</p><h3>Miharu Nagai</h3><p>Warm and attentive, Miharu makes room for one more at the family table. Her care often arrives as an extra serving or a question about your day.</p></div></article>
+          <article class="cast-card reveal"><div class="cast-portrait"><img src="assets/father.webp" alt="Tetsuo Nagai, the host family’s father" loading="lazy"></div><div class="cast-copy"><p class="eyebrow pink">Your host father</p><h3>Tetsuo Nagai</h3><p>Measured and serious at first, Tetsuo carries the responsibilities of home with quiet care. Getting to know him means noticing what he does between the words.</p></div></article>
+        </div>
+
+        <div class="friends-head reveal">
+          <p class="eyebrow pink">Around Tokyo</p>
+          <p>People outside the house have stories of their own.</p>
+        </div>
+        <div class="cast-grid friends-grid">
+          <article class="cast-card cast-card--compact reveal"><div class="cast-portrait"><img src="assets/sim.webp" alt="Sim, host of the photography club" loading="lazy"></div><div class="cast-copy"><p class="eyebrow pink">Photography club</p><h3>Sim</h3><p>A visiting guide with an eye for the frame. He’ll show you what makes a photograph worth keeping.</p></div></article>
+          <article class="cast-card cast-card--compact reveal"><div class="cast-portrait"><img src="assets/hana.webp" alt="Hana from the reading club" loading="lazy"></div><div class="cast-copy"><p class="eyebrow pink">Reading club</p><h3>Hana</h3><p>Quiet and observant, Hana notices the things everyone else walks past.</p></div></article>
+          <article class="cast-card cast-card--quote reveal"><div class="quote-mark" aria-hidden="true">“</div><blockquote>Ninety days is long enough to learn a city. Not quite long enough to leave it.</blockquote><p>An ordinary afternoon in <em>Elsewhere</em></p></article>
+        </div>
+      </div>
+    </section>
+
+    <section class="gallery wrap" id="gallery">
+      <div class="gallery-intro reveal">
+        <div>
+          <p class="eyebrow pink"><img src="assets/petal.png" alt=""> Screenshot gallery</p>
+          <h2>The days in between.</h2>
+        </div>
+        <p>Open a screenshot to see the game’s dialogue, choices, and locations up close.</p>
+      </div>
+      <div class="postcards">
+        <a class="postcard reveal" href="assets/gameplay-narita.webp" data-caption="The train from Narita"><img src="assets/gameplay-narita.webp" alt="The train from Narita" width="1280" height="720" loading="lazy"><span class="postcard__label"><span>The train from Narita</span><b class="postcard__num">01 / 06</b></span></a>
+        <a class="postcard reveal" href="assets/gameplay-morning.webp" data-caption="Morning with Hikari"><img src="assets/gameplay-morning.webp" alt="Morning with Hikari" width="1280" height="720" loading="lazy"><span class="postcard__label"><span>Morning with Hikari</span><b class="postcard__num">02 / 06</b></span></a>
+        <a class="postcard reveal" href="assets/gameplay-circle.webp" data-caption="Meeting Sim at the photography club"><img src="assets/gameplay-circle.webp" alt="Meeting Sim at the photography club" width="1280" height="720" loading="lazy"><span class="postcard__label"><span>Meeting Sim at the photography club</span><b class="postcard__num">03 / 06</b></span></a>
+        <a class="postcard reveal" href="assets/gameplay-matsuri.webp" data-caption="A neighborhood festival"><img src="assets/gameplay-matsuri.webp" alt="A neighborhood festival" width="1280" height="720" loading="lazy"><span class="postcard__label"><span>A neighborhood festival</span><b class="postcard__num">04 / 06</b></span></a>
+        <a class="postcard reveal" href="assets/gameplay-daibutsu.webp" data-caption="The Great Buddha of Kamakura"><img src="assets/gameplay-daibutsu.webp" alt="The Great Buddha of Kamakura" width="1280" height="720" loading="lazy"><span class="postcard__label"><span>The Great Buddha of Kamakura</span><b class="postcard__num">05 / 06</b></span></a>
+        <a class="postcard reveal" href="assets/gameplay-sento.webp" data-caption="A night at the sentō"><img src="assets/gameplay-sento.webp" alt="A night at the sentō" width="1280" height="720" loading="lazy"><span class="postcard__label"><span>A night at the sentō</span><b class="postcard__num">06 / 06</b></span></a>
+      </div>
+    </section>
+
+    <section class="last-train" aria-label="A late train ride">
+      <div class="last-train__bg" aria-hidden="true"></div>
+      <div class="wrap last-train-copy reveal">
+        <p class="eyebrow pink">Nakano Station <span aria-hidden="true">·</span> After dark</p>
+        <h2>By now, you know the way <span class="glitch" data-text="home">home</span>.</h2>
+        <p>For a moment, you’re sure you’ve stood on this platform before.</p>
+      </div>
+    </section>
+
+    <section class="endnote">
+      <img src="assets/petal.png" alt="">
+      <p class="eyebrow pink">Currently in development</p>
+      <h2>See you in Tokyo.</h2>
+      <a class="back-top" href="#top">Back to the title screen <span aria-hidden="true">↑</span></a>
+    </section>
+  </main>
+
+  <footer class="site-footer wrap">
+    <span class="wordmark"><img src="assets/petal.png" alt=""> Elsewhere</span>
+    <span>An indie visual novel</span>
+    <span>Made with Ren’Py</span>
+  </footer>
+
+  <dialog id="viewer" aria-labelledby="viewer-caption">
+    <div class="viewer-bar">
+      <button type="button" id="prev" aria-label="Previous screenshot">←</button>
+      <div class="viewer-meta"><p id="viewer-caption"></p><p class="viewer-count"><span id="viewer-index">01</span> / <span id="viewer-total">06</span></p></div>
+      <button type="button" id="next" aria-label="Next screenshot">→</button>
+      <button type="button" id="close" aria-label="Close gallery">×</button>
+    </div>
+    <div class="viewer-stage"><img id="viewer-image" alt=""></div>
+    <div class="viewer-filmstrip" id="filmstrip" aria-label="Choose a screenshot"></div>
+  </dialog>
+</body>
+</html>
